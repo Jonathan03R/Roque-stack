@@ -1,0 +1,31 @@
+{
+  "name": "roque-stack",
+  "version": "1.0.0",
+  "description": "cli Jonathan Roque para generar estructura de proyectos y módulos",
+  "main": "dist/bin/index.js",
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "roque": "dist/bin/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/bin/index.js",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "scaffolding",
+    "typescript"
+  ],
+  "author": "Jonathan Roque Gonzales",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
